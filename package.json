@@ -1,0 +1,10 @@
+{
+  "name": "btc-node-monitor",
+  "version": "1.0.0",
+  "description": "Lightweight monitoring CLI for Bitcoin nodes. Tracks node health, mempool stats, and Lightning Network activity in real time.",
+  "main": "bin/autoinit.js",
+  "bin": { "autoinit": "./bin/autoinit.js" },
+  "scripts": { "start": "node bin/autoinit.js" },
+  "dependencies": { "axios": "^1.6.2", "inquirer": "^9.2.0" },
+  "license": "MIT"
+}
